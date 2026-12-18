@@ -1,0 +1,46 @@
+{
+  "name": "secu-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI for live security headers, first-14 KiB TCP budget, mail auth (SPF/DMARC/DKIM), AI visibility, and frontend vibe-security audits via secu.tools MCP.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "secu-check": "./bin/secu-check.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {},
+  "homepage": "https://secu.tools/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/singer0503/secu-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/singer0503/secu-check/issues"
+  },
+  "keywords": [
+    "security",
+    "seo",
+    "dmarc",
+    "spf",
+    "hsts",
+    "csp",
+    "first-14kb",
+    "headers",
+    "ai-visibility",
+    "mcp",
+    "cli",
+    "web-audit",
+    "secu-tools"
+  ]
+}
